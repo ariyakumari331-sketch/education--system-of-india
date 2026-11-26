@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Ranking - Indian Education System</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Arial', sans-serif; background: #0a0a0a; color: #eee; line-height: 1.7; }
+        nav { background: #8B0000; padding: 15px; text-align: center; position: sticky; top: 0; z-index: 100; }
+        nav a { color: white; margin: 0 12px; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: #FFD700; }
+        .container { max-width: 900px; margin: auto; padding: 20px; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.9)), #1a1a1a; color: white; padding: 60px 20px; text-align: center; border-radius: 10px; margin: 20px 0; border: 1px solid #333; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 10px; color: #FFD700; text-shadow: 0 0 10px #FFD700; }
+        .hero p { font-size: 1.1rem; color: #ccc; }
+        .section { background: #1a1a1a; padding: 25px; border-radius: 10px; margin: 25px 0; border-left: 5px solid #8B0000; }
+        .section h2 { color: #FFD700; margin-bottom: 15px; font-size: 1.8rem; border-bottom: 2px solid #8B0000; padding-bottom: 8px; }
+        .section h3 { color: #FFD700; margin: 20px 0 10px; font-size: 1.3rem; }
+        .section p { margin-bottom: 12px; color: #ddd; }
+        .section ul { margin-left: 20px; margin-top: 10px; }
+        .section li { margin-bottom: 10px; color: #ccc; }
+        .highlight { background: #222; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 3px solid #FFD700; }
+        .highlight b { color: #FFD700; }
+        .theory-box { background: #1a1a2e; padding: 20px; border-radius: 8px; margin: 20px 0; border: 1px solid #8B0000; }
+        .theory-box h4 { color: #FFD700; margin-bottom: 10px; font-size: 1.2rem; }
+        .theory-box p { color: #ccc; font-size: 0.95rem; }
+        .rank-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 20px 0; }
+        .rank-card { background: #222; padding: 20px; border-radius: 8px; border-top: 3px solid #8B0000; text-align: center; }
+        .rank-card .rank { font-size: 2.5rem; color: #FFD700; font-weight: bold; margin-bottom: 5px; }
+        .rank-card .country { font-size: 1.2rem; color: #fff; margin-bottom: 8px; }
+        .rank-card .score { color: #ccc; font-size: 0.9rem; }
+        .rank-card.india { border-top: 3px solid #FFD700; background: #2a1a1a; }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+        .stat-card { background: #222; padding: 20px; border-radius: 8px; border-top: 3px solid #8B0000; text-align: center; }
+        .stat-card .number { font-size: 2rem; color: #FFD700; font-weight: bold; margin-bottom: 5px; }
+        .stat-card .label { color: #ccc; font-size: 0.9rem; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #222; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #333; }
+        th { background: #8B0000; color: white; }
+        td { color: #ddd; }
+        .back-btn { display: inline-block; background: #8B0000; color: white; padding: 12px 25px; border-radius: 5px; text-decoration: none; margin: 20px 0; font-weight: bold; }
+        .back-btn:hover { background: #FFD700; color: #1a1a1a; }
+        footer { background: #8B0000; color: white; text-align: center; padding: 20px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="global-ranking.html">Global Ranking</a>
+        <a href="comparison.html">Comparison</a>
+        <a href="nep-2020.html">NEP 2020</a>
+        <a href="advantages.html">Advantages</a>
+        <a href="challenges.html">Challenges</a>
+    </nav>
+
+    <div class="container">
+        <div class="hero">
+            <h1>🌍 GLOBAL RANKING</h1>
+            <p>Indian Education System in World Rankings | Theory, Data & Comparative Analysis</p>
+        </div>
+
+        <div class="section">
+            <h2>Definition: What are Global Education Rankings?</h2>
+            <p><b>Global Education Rankings</b> are standardized assessments and indices that compare education systems, universities, and learning outcomes across countries. They measure quality, access, equity, research output, and graduate employability to benchmark national performance.</p>
+            
+            <div class="highlight">
+                <b>Purpose:</b> Rankings help identify best practices, diagnose weaknesses, attract international students, and guide policy reforms. However, they also face criticism for Western bias, quantitative focus, and neglecting local contexts.
+            </div>
+
+            <p><b>Major Global Rankings:</b><br>
+            1. <b>PISA</b> - Programme for International Student Assessment by OECD<br>
+            2. <b>QS World University Rankings</b> - Higher education institutions<br>
+            3. <b>THE World University Rankings</b> - Times Higher Education<br>
+            4. <b>UNESCO GEM Report</b> - Global Education Monitoring<br>
+            5. <b>WEF Global Competitiveness</b> - Skills pillar<br>
+            6. <b>UNDP Education Index</b> - Part of HDI</p>
+        </div>
+
+        <div class="section">
+            <h2>India's Current Global Rankings 2025-2026</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="number">Did Not Participate</div>
+                    <div class="label">PISA 2022<br>Last: 72/73 in 2009</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">3</div>
+                    <div class="label">Top 200 Universities<br>QS 2026</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">41</div>
+                    <div class="label">IISc Bangalore<br>QS World Rank 2026</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">129/191</div>
+                    <div class="label">UNDP Education Index<br>HDI 2024</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">35/140</div>
+                    <div class="label">WEF Skills Index<br>2024</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">107/163</div>
+                    <div class="label">Education Spending<br>% of GDP</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Theoretical Framework: Why Rankings Matter & Their Limitations</h2>
+            
+            <div class="theory-box">
+                <h4>1. New Public Management Theory</h4>
+                <p><b>Concept:</b> Rankings apply business logic to education - competition, accountability, performance metrics. Universities compete for rank like companies compete for market share.</p>
+                <p><b>Indian Impact:</b> IITs, IIMs now focus on QS metrics - citations, faculty ratio, international students. NIRF ranking created domestic competition. Positive: Quality improved. Negative: Teaching neglected for research.</p>
+                <p><b>Critique:</b> Education is not a product. Ranking creates "audit culture" - gaming metrics instead of real learning.</p>
+            </div>
+
+            <div class="theory-box">
+                <h4>2. World Culture Theory - John Meyer</h4>
+                <p><b>Concept:</b> Global rankings create "world culture of education" - all countries adopt similar standards, curriculum, pedagogy. Local diversity lost.</p>
+                <p><b>Indian Evidence:</b> NEP 2020 explicitly mentions "global best practices". CBSE adopts Cambridge-style questions. IITs follow MIT model. Indian education becoming westernized to climb ranks.</p>
+                <p><b>Dilemma:</b> Should India chase global ranks or preserve indigenous knowledge systems? NEP 2020 tries both - Indian roots, global wings.</p>
+            </div>
+
+            <div class="theory-box">
+                <h4>3. Postcolonial Critique Theory</h4>
+                <p><b>Concept:</b> Rankings are Western constructs with Western bias. English language, STEM focus, research citations all favor US/UK. Non-Western knowledge systems undervalued.</p>
+                <p><b>Indian Evidence:</b> PISA tests in English disadvantage rural students. QS ranks weight research citations - Indian journals not indexed. Ayurveda, Sanskrit, Yoga not counted as "research".</p>
+                <p><b>Response:</b> India developing own ranking - NIRF. Also pushing for indigenous knowledge recognition in global forums. IKS - Indian Knowledge Systems initiative.</p>
+            </div>
+
+            <div class="theory-box">
+                <h4>4. Human Capital Theory</h4>
+                <p><b>Concept:</b> Rankings signal quality of human capital to global employers, investors. Higher rank = better jobs, FDI, brain gain.</p>
+                <p><b>Indian Reality:</b> Despite low PISA, Indian IT engineers dominate Silicon Valley. Despite low QS ranks, IIT graduates are CEOs of Google, Microsoft. Shows rankings don't capture full picture.</p>
+                <p><b>Paradox:</b> India produces global talent but ranks low. System creates toppers through coaching, not through schools. Private tutoring fills quality gap.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>PISA Rankings: India's Performance & Controversy</h2>
+            <p><b>PISA</b> tests 15-year-olds in Reading, Maths, Science every 3 years. Gold standard for school education comparison.</p>
+            
+            <table>
+                <tr>
+                    <th>Year</th>
+                    <th>India Rank</th>
+                    <th>Score</th>
+                    <th>Top Country</th>
+                    <th>Controversy</th>
+                </tr>
+                <tr>
+                    <td>2009</td>
+                    <td>72 out of 73</td>
+                    <td>328 Maths</td>
+                    <td>Shanghai 600</td>
+                    <td>Only Tamil Nadu + HP participated</td>
+                </tr>
+                <tr>
+                    <td>2012</td>
+                    <td>Did Not Participate</td>
+                    <td>-</td>
+                    <td>Shanghai 613</td>
+                    <td>Govt withdrew citing "unfair"</td>
+                </tr>
+                <tr>
+                    <td>2015</td>
+                    <td>Did Not Participate</td>
+                    <td>-</td>
+                    <td>Singapore 564</td>
+                    <td>Focus on domestic assessment</td>
+                </tr>
+                <tr>
+                    <td>2018</td>
+                    <td>Did Not Participate</td>
+                    <td>-</td>
+                    <td>China 591</td>
+                    <td>Preparing for 2025</td>
+                </tr>
+                <tr>
+                    <td>2022</td>
+                    <td>Did Not Participate</td>
+                    <td>-</td>
+                    <td>China 547</td>
+                    <td>COVID delay</td>
+                </tr>
+                <tr>
+                    <td>2025</td>
+                    <td>Expected Participation</td>
+                    <td>Target 400+</td>
+                    <td>TBD</td>
+                    <td>NEP 2020 reforms tested</td>
+                </tr>
+            </table>
+
+            <div class="highlight">
+                <b>Critical Analysis:</b> India's 2009 PISA disaster - ranked 72/73, only above Kyrgyzstan - exposed rote learning failure. Govt withdrew citing "cultural bias" and "not representative". Critics say India afraid of truth. NEP 2020 designed to improve PISA scores. 2025 participation will be litmus test of reforms. If India scores below 400, NEP 2020 failed. If above 450, transformation proven.
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>QS World University Rankings 2026: Indian Universities</h2>
+            <div class="rank-grid">
+                <div class="rank-card">
+                    <div class="rank">1</div>
+                    <div class="country">MIT, USA</div>
+                    <div class="score">100.0</div>
+                </div>
+                <div class="rank-card">
+                    <div class="rank">2</div>
+                    <div class="country">Imperial, UK</div>
+                    <div class="score">99.4</div>
+                </div>
+                <div class="rank-card">
+                    <div class="rank">3</div>
+                    <div class="country">Oxford, UK</div>
+                    <div class="score">99.2</div>
+                </div>
+                <div class="rank-card india">
+                    <div class="rank">41</div>
+                    <div class="country">IISc Bangalore</div>
+                    <div class="score">82.1</div>
+                </div>
+                <div class="rank-card india">
+                    <div class="rank">59</div>
+                    <div class="country">IIT Delhi</div>
+                    <div class="score">78.4</div>
+                </div>
+                <div class="rank-card india">
+                    <div class="rank">61</div>
+                    <div class="country">IIT Bombay</div>
+                    <div class="score">77.9</div>
+                </div>
+                <div class="rank-card">
+                    <div class="rank">17</div>
+                    <div class="country">Tsinghua, China</div>
+                    <div class="score">91.2</div>
+                </div>
+                <div class="rank-card">
+                    <div class="rank">25</div>
+                    <div class="country">NUS, Singapore</div>
+                    <div class="score">88.7</div>
+                </div>
+            </div>
+
+            <table>
+                <tr>
+                    <th>Indian University</th>
+                    <th>QS 2026 Rank</th>
+                    <th>Strength</th>
+                    <th>Weakness</th>
+                </tr>
+                <tr>
+                    <td>IISc Bangalore</td>
+                    <td>41</td>
+                    <td>Citations, Research</td>
+                    <td>International faculty</td>
+                </tr>
+                <tr>
+                    <td>IIT Delhi</td>
+                    <td>59</td>
+                    <td>Employer reputation</td>
+                    <td>Faculty-student ratio</td>
+                </tr>
+                <tr>
+                    <td>IIT Bombay</td>
+                    <td>61</td>
+                    <td>Academic reputation</td>
+                    <td>International students</td>
+                </tr>
+                <tr>
+                    <td>IIT Madras</td>
+                    <td>73</td>
+                    <td>Research output</td>
+                    <td>International faculty</td>
+                </tr>
+                <tr>
+                    <td>IIT Kanpur</td>
+                    <td>87</td>
+                    <td>Citations per faculty</td>
+                    <td>International students</td>
+                </tr>
+                <tr>
+                    <td>University of Delhi</td>
+                    <td>521-530</td>
+                    <td>Academic reputation</td>
+                    <td>Research, Faculty ratio</td>
+                </tr>
+                <tr>
+                    <td>JNU</td>
+                    <td>601-650</td>
+                    <td>Social sciences</td>
+                    <td>Overall research</td>
+                </tr>
+            </table>
+
+            <div class="theory-box">
+                <h4>Why India Lags in University Rankings: Theoretical Explanation</h4>
+                <p><b>1. Faculty-Student Ratio:</b> QS requires 1:8, India has 1:24. Impossible to provide quality mentoring.</p>
+                <p><b>2. International Faculty:</b> QS gives 5% weight. India has <1% foreign faculty due to visa, salary issues.</p>
+                <p><b>3. Research Citations:</b> Indian research in low-impact journals. Language barrier, less collaboration.</p>
+                <p><b>4. Funding:</b> Harvard endowment $53 Billion, IIT Bombay ₹5,000 Crore. 100x gap.</p>
+                <p><b>5. Teaching vs Research:</b> Indian faculty teach 16 hours/week vs 6 hours in US. No time for research.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>UNESCO & UNDP Rankings: Access vs Quality</h2>
+            <table>
+                <tr>
+                    <th>Index</th>
+                    <th>India Rank 2024</th>
+                    <th>Score</th>
+                    <th>Top Country</th>
+                    <th>What It Measures</th>
+                </tr>
+                <tr>
+                    <td>UNDP Education Index</td>
+                    <td>129 / 191</td>
+                    <td>0.641</td>
+                    <td>Germany 0.943</td>
+                    <td>Mean years of schooling + Expected years</td>
+                </tr>
+                <tr>
+                    <td>UNESCO GEM Report</td>
+                    <td>Medium</td>
+                    <td>-</td>
+                    <td>Finland</td>
+                    <td>Equity, Inclusion, Quality</td>
+                </tr>
+                <tr>
+                    <td>WEF Global Competitiveness - Skills</td>
+                    <td>35 / 140</td>
+                    <td>71.2</td>
+                    <td>Switzerland 87.5</td>
+                    <td>Current + Future workforce skills</td>
+                </tr>
+                <tr>
+                    <td>World Bank Human Capital Index</td>
+                    <td>116 / 174</td>
+                    <td>0.49</td>
+                    <td>Singapore 0.88</td>
+                    <td>Health + Education → Productivity</td>
+                </tr>
+                <tr>
+                    <td>Legatum Prosperity Index - Education</td>
+                    <td>104 / 167</td>
+                    <td>54.2</td>
+                    <td>Singapore 89.3</td>
+                    <td>Access, Quality, Human Capital</td>
+                </tr>
+            </table>
+
+            <div class="highlight">
+                <b>Pattern:</b> India ranks 100-130 in most global indices - "medium human development". Strength in access - 99.3% enrollment. Weakness in quality - learning outcomes, skills, research. China ranks 20-40, Singapore 1-10. Shows quantity without quality doesn't improve rankings.
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Critical Analysis: Should India Care About Rankings?</h2>
+            <h3>Arguments FOR Rankings:</h3>
+            <ul>
+                <li><b>Accountability:</b> Rankings force universities to improve. NIRF made Indian HEIs competitive.</li>
+                <li><b>International Students:</b> 50,000 foreign students choose based on ranks. Revenue + soft power.</li>
+                <li><b>Benchmarking:</b> Shows where India stands, what to improve. PISA exposed rote learning crisis.</li>
+                <li><b>Funding:</b> High-ranked universities get more grants, CSR, alumni donations.</li>
+                <li><b>Brain Gain:</b> Top rank attracts Indian diaspora professors back.</li>
+            </ul>
+
+            <h3>Arguments AGAINST Rankings:</h3>
+            <ul>
+                <li><b>Western Bias:</b> English publications, STEM focus, citation cartels favor US/UK. Ayurveda research not counted.</li>
+                <li><b>Gaming:</b> Universities hire citation-farm faculty, manipulate data. Quality compromised for metrics.</li>
+                <li><b>Neglect Teaching:</b> Rankings weight research 60%, teaching 0%. Professors ignore students to publish.
